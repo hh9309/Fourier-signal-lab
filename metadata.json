@@ -1,0 +1,6 @@
+{
+  "name": "傅里叶与连续信号实验室",
+  "description": "基于傅里叶变换与连续物理模型的多维度交互式信号探究平台。包含时频解构、二维空间滤波、偏微分方程模拟、量子全息沙盒、算法一键代码转换以及AI频域智能洞察。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
